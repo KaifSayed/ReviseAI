@@ -25,7 +25,7 @@ Successfully migrated from Google Gemini to OpenAI API!
 **backend/.env:**
 - Changed from: `GEMINI_API_KEY`
 - Changed to: `OPENAI_API_KEY`
-- New key: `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`
+- New key: `your key -- k `
 
 ### 3. Updated Code
 **backend/app.py:**
@@ -86,7 +86,7 @@ pip install -r requirements.txt
 ### Step 2: Verify Environment
 Check that `.env` file has:
 ```
-OPENAI_API_KEY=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
+OPENAI_API_KEY= (your key)SSSSS
 ```
 
 ### Step 3: Start Backend
